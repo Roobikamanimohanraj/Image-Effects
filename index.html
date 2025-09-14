@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Image Effects - Simple</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #f0f0f0;
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        padding: 50px;
+      }
+
+      .image-container {
+        width: 200px;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        transition: transform 0.3s ease;
+      }
+
+      .image-container img {
+        width: 100%;
+        display: block;
+        filter: grayscale(100%); /* default grayscale */
+        transition: all 0.3s ease;
+      }
+
+      /* Hover effects: restore color + blur + border */
+      .image-container img:hover {
+        filter: grayscale(0%) blur(2px);
+        border: 3px solid #ff7eb3;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="image-container">
+      <img src="D:\ruby\new css tasks\t9\k1.jpg" alt="Image 1" />
+    </div>
+
+    <div class="image-container">
+      <img src="D:\ruby\new css tasks\t9\paris france.jpg" alt="Image 2" />
+    </div>
+  </body>
+</html>
